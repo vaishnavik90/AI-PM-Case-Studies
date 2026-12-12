@@ -55,3 +55,18 @@ This project is currently a Figma prototype. It demonstrates the proposed produc
 ## 8. Future Scope
 
 Explore developing a functional version with real user input, document processing and AI-generated study explanations.
+
+## 9. Prototype Screenshots
+
+### 1. Home Screen
+![Home Screen](./01-Home-Screen.png)
+
+### 2. Study Material Input Screen
+![Study Material Input Screen](./02-Study-Material-Input.png)
+
+### 3. AI-Generated Result Screen
+![AI-Generated Result Screen](./03-AI-Generated-Result.png)
+
+### 4. Feedback Screen
+![Feedback Screen](./04-Feedback-Screen.png)
+
