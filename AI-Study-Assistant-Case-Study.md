@@ -107,6 +107,10 @@ Future development will focus on:
 
 Mitigation measures are planned for future development.
 
+## 12. Conclusion
+
+This project demonstrates my approach to AI product planning, prototyping, usability testing, product decisions and AI evaluation planning. Functional development and AI testing remain future steps.
+
 
 
 
