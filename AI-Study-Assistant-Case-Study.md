@@ -2,105 +2,82 @@
 
 ## 1. Project Overview
 
-**Project Name:** AI Study Assistant
+An AI-powered study assistant concept designed to help students understand complex academic materials and prepare for examinations efficiently.
 
-**Project Type:** AI-powered study assistance product concept and UX case study.
-
-**My Role:** Independent AI Product Management learner.
-
-**Project Status:** Figma prototype and product documentation.
-
-The AI Study Assistant is a product concept designed to help students understand lengthy study materials, identify important information, and simplify complex topics through AI-generated summaries and explanations.
-
-The product aims to support students in their learning, understanding, and exam preparation.
-
-### Work Completed
-
-- Defined the product concept and objectives.
-- Created a Product Requirements Document (PRD).
-- Designed a Figma prototype with four user interface screens.
-- Created an AI evaluation plan to assess the quality of future AI-generated outputs.
-
-The current prototype demonstrates the intended user experience using predefined sample study material. Functional AI integration and user-provided study material input are planned for future development.
+**My Role:** Independent AI Product Management learner  
+**Project Status:** Figma prototype and product documentation  
+**Tools:** Figma, GitHub
 
 ## 2. Problem Statement
 
-Students may face difficulties when studying lengthy notes, textbooks, and other academic materials, especially when preparing for examinations within a limited time.
+Students may face challenges when:
 
-### Key Problems
+- Reading lengthy academic materials.
+- Identifying important concepts for revision.
+- Understanding complex topics.
+- Preparing concise study notes manually.
 
-- Lengthy study materials can be time-consuming to read and understand.
-- Identifying important information from large amounts of content can be difficult.
-- Complex concepts may be difficult to understand without simpler explanations.
-- Preparing revision notes manually can require time and effort.
-
-### Proposed Solution
-
-The AI Study Assistant aims to address these challenges by providing AI-generated summaries, highlighting important information and simplifying complex concepts.
-
-The proposed product aims to make studying more efficient, understandable, and convenient for students.
-
-### Problem Validation Status
-
-These problems are currently considered product assumptions. Further user research and feedback would be required to validate them.
+These are product assumptions that require further user research and validation.
 
 ## 3. Target Users
 
-The AI Study Assistant is designed for students who need support in understanding academic content and preparing for examinations.
+| Target User | User Need |
+| --- | --- |
+| College students | Understand academic materials |
+| Exam preparation students | Identify key points and revise efficiently |
+| Students struggling with complex topics | Access simplified explanations |
 
-### Primary Target Users
+## 4. Proposed Solution & Core Features
 
-| Target User | User Need | Proposed Product Value |
-| --- | --- | --- |
-| College students | Understand lengthy study materials | Clear summaries |
-| Exam preparation students | Identify important information and revise efficiently | Key points and revision |
-| Students struggling with complex material | Understand difficult academic concepts | Simplified explanations |
+The proposed product aims to simplify learning through AI-powered study assistance.
 
-### Why These Users?
+| Feature | Intended Functionality |
+| --- | --- |
+| Home Screen | Access the study assistant |
+| Study Material Input | Submit study materials and questions |
+| AI-Generated Results | Receive summaries, key points and simplified explanations |
+| User Feedback | Provide feedback on the usefulness of results |
 
-- College students may benefit from reducing the time spent understanding lengthy academic materials.
-- Exam preparation students may benefit from summaries and organized key points.
-- Students struggling with complex topics may benefit from simpler and more understandable explanations.
+**Expected Value:** Reduced study effort, improved understanding and efficient revision.
 
-### Target User Validation Status
+## 5. Prototype & User Journey
 
-These target user groups are currently identified based on the proposed product concept. Further user research and feedback would help validate their needs and refine the product requirements.
+A four-screen interactive Figma prototype demonstrates the intended product experience.
 
-## 4. Product Goal
+**User Journey:** Home → Study Material Input → Study Results → Feedback
 
-The primary goal of the AI Study Assistant is to help students understand academic materials more efficiently through clear, relevant, and useful AI-generated summaries and explanations.
+**Figma Prototype:** [View Interactive Prototype](https://www.figma.com/proto/wBJ8mr1HLESzY0l5OX9GX0/AI-Study-Assistant?node-id=1-4&t=wvMb3EercO0FTXXK-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
 
-### Product Objectives
+**Screen Designs:** [View UI Screens](./AI-Study-Assistant)
 
-- Simplify lengthy and complex study materials.
-- Help students identify important concepts and information.
-- Provide clear and understandable explanations.
-- Support efficient revision and examination preparation.
-- Reduce the effort required to prepare concise study notes.
+## 6. Product Documentation & AI Evaluation
 
-### Intended User Interaction
+- [Product Requirements Document (PRD)](./AI-Study-Assistant/AI%20Study%20Assistant%20PRD%20%281%29.pdf)
+- [AI Evaluation Plan](./AI-Study-Assistant-Evaluation-Plan.md)
 
-In the future functional application students will be able to:
+The evaluation plan defines five criteria for assessing future AI-generated outputs:
 
-1. Provide their study material.
-2. Request AI-generated summaries and explanations.
-3. Review the generated results.
-4. Provide feedback on the usefulness of the results.
+- Accuracy
+- Relevance
+- Completeness
+- Clarity
+- Faithfulness
 
-### Expected Product Value
+## 7. Current Limitations & Next Steps
 
-The AI Study Assistant aims to provide:
+The current prototype uses predefined sample inputs and outputs. It does not support real document processing, live AI-generated responses or actual feedback collection.
 
-- Time savings during study and revision.
-- Better understanding of complex academic concepts.
-- Easier access to important information.
-- A simple and student-friendly learning experience.
+Future development will focus on:
 
-### Current Implementation Status
+- Building a functional application with AI integration.
+- Supporting user-provided study materials.
+- Conducting user research and usability testing.
+- Evaluating AI output quality.
 
-The current Figma prototype demonstrates the intended user journey using predefined sample inputs and outputs.
 
-Functional AI integration, user-provided study material input, and actual feedback collection are planned for future development.
 
-The expected product benefits will need to be validated through future user testing and AI evaluation.
+
+
+
+
 
