@@ -97,6 +97,16 @@ Future development will focus on:
 
 **Product Decision:** Prioritize realistic user interactions and flexible input in the next iteration. These improvements are proposed, not implemented.
 
+## 11. AI Risks and Mitigation
+
+- **Incorrect information:** Verify facts.
+- **Hallucinations:** Ground outputs in source material.
+- **Privacy:** Protect student data.
+- **Inconsistent outputs:** Test across diverse inputs.
+- **Overreliance:** Encourage human verification.
+
+Mitigation measures are planned for future development.
+
 
 
 
