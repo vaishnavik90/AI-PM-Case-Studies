@@ -74,6 +74,28 @@ Future development will focus on:
 - Conducting user research and usability testing.
 - Evaluating AI output quality.
 
+## 8. Usability Testing
+
+- **Objective:** Assess navigation, study material input, result clarity and feedback experience.
+- **Participants:** 3 participants.
+- **Method:** Prototype testing using Figma Present mode.
+- **Tasks:** Attempt study material input, review sample results and provide feedback.
+
+## 9. Key Findings
+
+- **Limited input:** Users could not enter their own questions or study materials.
+- **No document upload:** Users could not upload actual study documents.
+- **Restricted navigation:** Predefined buttons and hotspots limited free exploration.
+
+## 10. Improvements and Product Decisions
+
+| Finding | Proposed Improvement |
+| --- | --- |
+| Limited input | Add editable text fields |
+| No document upload | Enable document uploads |
+| Restricted navigation | Improve navigation and user control |
+
+**Product Decision:** Prioritize realistic user interactions and flexible input in the next iteration. These improvements are proposed, not implemented.
 
 
 
