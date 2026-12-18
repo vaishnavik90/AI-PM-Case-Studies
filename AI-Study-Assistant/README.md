@@ -70,3 +70,30 @@ Explore developing a functional version with real user input, document processin
 ### 4. Feedback Screen
 ![Feedback Screen](./04-Feedback-Screen.png)
 
+## 10. Live Application — StudyMate AI
+
+The initial Figma prototype has been developed into a functional AI-powered MVP and deployed using Streamlit Community Cloud.
+
+### Live Demo
+
+[Launch StudyMate AI](https://studymate-ai-vaishnavi.streamlit.app/)
+
+### Technology Stack
+
+- Python
+- Streamlit
+- Google Gemini API
+- PyPDF
+- GitHub
+- Streamlit Community Cloud
+
+### Current Status
+
+- Functional MVP developed
+- AI-generated explanations and quick summaries implemented
+- Manual functional testing completed
+- Application successfully deployed online
+
+### Limitations
+
+AI-generated responses may contain inaccuracies. Further AI evaluation and user testing are planned.
