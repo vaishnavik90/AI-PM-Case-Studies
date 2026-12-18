@@ -95,7 +95,7 @@ Future development will focus on:
 | No document upload | Enable document uploads |
 | Restricted navigation | Improve navigation and user control |
 
-**Product Decision:** Prioritize realistic user interactions and flexible input in the next iteration. These improvements are proposed, not implemented.
+**Product Decision:** Prioritize realistic user interactions and flexible input. These improvements were proposed during the initial prototype stage, with core input improvements implemented in the functional MVP.
 
 ## 11. AI Risks and Mitigation
 
@@ -107,10 +107,45 @@ Future development will focus on:
 
 Mitigation measures are planned for future development.
 
-## 12. Conclusion
+## 12. Functional MVP — StudyMate AI
 
-This project demonstrates my approach to AI product planning, prototyping, usability testing, product decisions and AI evaluation planning. Functional development and AI testing remain future steps.
+The initial Figma prototype was developed into a functional AI-powered study assistant called StudyMate AI.
 
+### Implemented Features
+
+- User-entered questions and study material
+- PDF document upload
+- AI-generated student-friendly explanations
+- Quick summaries
+- Response regeneration
+- AI-generated content disclaimer
+
+### Technology Stack
+
+- Python
+- Streamlit
+- Google Gemini API
+- PyPDF
+- GitHub
+- Streamlit Community Cloud
+
+### Functional Testing
+
+Manual functional testing was conducted to check the application's core features. The tested features worked as expected.
+
+Formal AI evaluation and further user testing remain future steps.
+
+### Live Application
+
+[Launch StudyMate AI](https://studymate-ai-vaishnavi.streamlit.app/)
+
+## 13. Conclusion
+
+This project demonstrates my approach to AI product management, including problem identification, product planning, PRD creation, prototyping, usability testing, product decisions, AI evaluation planning, functional MVP development and deployment.
+
+The project progressed from an initial Figma prototype to a functional AI-powered application accessible online.
+
+Future improvements will focus on AI response accuracy, reliability, user feedback and continuous product improvement.
 
 
 
