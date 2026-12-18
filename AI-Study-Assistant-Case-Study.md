@@ -5,8 +5,8 @@
 An AI-powered study assistant concept designed to help students understand complex academic materials and prepare for examinations efficiently.
 
 **My Role:** Independent AI Product Management learner  
-**Project Status:** Figma prototype and product documentation  
-**Tools:** Figma, GitHub
+**Project Status:** Functional MVP developed, manually tested and deployed online.
+**Tools:** Figma, Python, Streamlit, Google Gemini API, PyPDF, GitHub and Streamlit Community Cloud.
 
 ## 2. Problem Statement
 
